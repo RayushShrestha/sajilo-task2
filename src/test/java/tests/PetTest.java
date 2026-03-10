@@ -11,7 +11,6 @@ public class PetTest extends BaseTest {
 
         String data = "{\n" +
                 "  \"category\": {\n" +
-                "    \"id\": 1,\n" +
                 "    \"name\": \"sajilo\"\n" +
                 "  },\n" +
                 "  \"name\": \"Buddy\",\n" +

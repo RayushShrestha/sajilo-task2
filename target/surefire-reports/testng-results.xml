@@ -2,16 +2,16 @@
 <testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-03-10T20:40:39 NPT" name="AllTestsSuite" finished-at="2026-03-10T20:40:49 NPT" duration-ms="9514">
+  <suite started-at="2026-03-10T20:45:40 NPT" name="AllTestsSuite" finished-at="2026-03-10T20:45:49 NPT" duration-ms="9730">
     <groups>
     </groups>
-    <test started-at="2026-03-10T20:40:39 NPT" name="AllTests" finished-at="2026-03-10T20:40:49 NPT" duration-ms="9514">
+    <test started-at="2026-03-10T20:45:40 NPT" name="AllTests" finished-at="2026-03-10T20:45:49 NPT" duration-ms="9730">
       <class name="tests.PetTest">
-        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PetTest@72057ecf]" started-at="2026-03-10T20:40:39 NPT" name="setup" finished-at="2026-03-10T20:40:45 NPT" duration-ms="6139" status="PASS">
+        <test-method is-config="true" signature="setup()[pri:0, instance:tests.PetTest@72057ecf]" started-at="2026-03-10T20:45:40 NPT" name="setup" finished-at="2026-03-10T20:45:46 NPT" duration-ms="6376" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setup -->
-        <test-method signature="add()[pri:0, instance:tests.PetTest@72057ecf]" started-at="2026-03-10T20:40:45 NPT" name="add" finished-at="2026-03-10T20:40:49 NPT" duration-ms="3336" status="PASS">
+        <test-method signature="add()[pri:0, instance:tests.PetTest@72057ecf]" started-at="2026-03-10T20:45:46 NPT" name="add" finished-at="2026-03-10T20:45:49 NPT" duration-ms="3316" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- add -->
