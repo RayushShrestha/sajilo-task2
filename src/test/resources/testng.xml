@@ -1,9 +1,16 @@
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 
-<suite name="AllTestsSuite">
-    <test name="AllTests">
-        <packages>
-            <package name="tests"/>
-        </packages>
-    </test>
+<suite name="PetSuite">
+
+<test name="PetFlow">
+
+<classes>
+
+<class name="tests.PetTest"/>
+<class name="tests.GetTest"/>
+
+</classes>
+
+</test>
+
 </suite>

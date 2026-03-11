@@ -1,11 +1,14 @@
 package tests;
 
+import java.util.Random;
+
 import org.testng.annotations.Test;
 import base.BaseTest;
 import pages.AddPet;
 
 public class PetTest extends BaseTest {
 
+	public static String petName = "Buddy" + (int)(Math.random()*1000); 
     @Test
     public void add() {
 
@@ -13,7 +16,7 @@ public class PetTest extends BaseTest {
                 "  \"category\": {\n" +
                 "    \"name\": \"sajilo\"\n" +
                 "  },\n" +
-                "  \"name\": \"Buddy\",\n" +
+                "  \"name\": \"" + petName + "\",\n" +
                 "  \"photoUrls\": [],\n" +
                 "  \"tags\": [\n" +
                 "    {\"name\": \"friendly\"},\n" +
@@ -24,5 +27,6 @@ public class PetTest extends BaseTest {
 
         AddPet pet = new AddPet(driver);
         pet.postPet(data);
+        System.out.println(petName);
     }
 }

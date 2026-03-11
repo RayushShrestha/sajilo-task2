@@ -1,3 +1,5 @@
 base\BaseTest.class
 pages\AddPet.class
+pages\GetPet.class
+tests\GetTest.class
 tests\PetTest.class
